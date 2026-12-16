@@ -1,0 +1,34 @@
+Job Title: Software Developer
+
+Job Description:
+- Design, develop, test, and maintain software applications.
+- Write clean, readable, and efficient code.
+- Identify and resolve software bugs and system issues.
+- Collaborate effectively with cross-functional development teams.
+- Build software solutions based on user and business requirements.
+
+Required Technical Skills:
+- C, C++, or Java
+- Python
+- Data Structures and Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- SQL and Database Management
+- Git and GitHub
+- Software Development Life Cycle (SDLC)
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, IT, or a related field.
+- B.Tech/B.E. in Computer Science preferred.
+- Strong core programming and problem-solving fundamentals.
+
+Required Experience:
+- 0–2 years of experience for entry-level positions.
+- Practical application through academic projects, internships, or hackathons.
+- Hands-on experience developing and testing applications.
+
+Preferred Skills:
+- Problem-solving and analytical thinking.
+- Communication and team collaboration.
+- Debugging and troubleshooting.
+- Familiarity with Agile methodologies.
+- Adaptability and continuous learning mindset.

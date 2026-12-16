@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f8fc">
+    <title>TalNext | Discover Your Next Career Move</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-icon">T</span>
+            <span>Tal<span class="brand-accent">Next</span></span>
+        </a>
+        <nav>
+            <a href="#analyzer" class="nav-link active">Resume Analyzer</a>
+            <a href="#how-it-works" class="nav-link">How it works</a>
+        </nav>
+        <span class="header-tag">AI Career Intelligence</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAREER, BETTER ALIGNED</div>
+            <h1>Discover your next<br><span>career move.</span></h1>
+            <p class="hero-text">
+                Upload your resume. Explore your strengths.
+                Find the career opportunities that match your skills.
+            </p>
+        </section>
+
+        <section class="analyzer-section" id="analyzer">
+            <div class="section-heading">
+                <div>
+                    <p class="section-kicker">GET STARTED</p>
+                    <h2>Analyze your resume</h2>
+                    <p class="muted">Let TalNext discover where your skills can take you.</p>
+                </div>
+                <div class="step-label"><span>01</span> Upload resume</div>
+            </div>
+
+            <div class="upload-card">
+                <input type="file" id="resumeInput" accept=".pdf,application/pdf" hidden>
+                <div class="drop-zone" id="dropZone">
+                    <div class="upload-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 16V4m-5 5 5-5 5 5"/>
+                            <path d="M20 16.5v2A1.5 1.5 0 0 1 18.5 20h-13A1.5 1.5 0 0 1 4 18.5v-2"/>
+                        </svg>
+                    </div>
+                    <h3>Drop your resume here</h3>
+                    <p>or <button type="button" class="browse-button" id="browseButton">browse files</button> from your device</p>
+                    <span class="file-hint">PDF files only</span>
+                    <div class="selected-file" id="selectedFile" hidden>
+                        <span class="pdf-icon">PDF</span>
+                        <span id="fileName"></span>
+                        <button type="button" id="removeFile" aria-label="Remove selected file">×</button>
+                    </div>
+                </div>
+
+                <div class="upload-footer">
+                    <div class="privacy-note">
+                        <span class="lock-icon">⌑</span>
+                        Your resume is processed securely for analysis.
+                    </div>
+                    <button class="primary-button" id="analyzeButton" disabled>
+                        Analyze my resume <span>→</span>
+                    </button>
+                </div>
+                <p class="status-message" id="statusMessage" role="status"></p>
+            </div>
+        </section>
+
+        <section class="loading-panel" id="loadingPanel" hidden>
+            <div class="spinner"></div>
+            <h3>Analyzing your resume...</h3>
+            <p>Identifying your skills and comparing career matches.</p>
+        </section>
+
+        <section class="results-section" id="resultsSection" hidden>
+            <div class="results-heading">
+                <div>
+                    <p class="section-kicker">YOUR RESULTS</p>
+                    <h2>Your career match report</h2>
+                    <p class="muted">A breakdown of your resume and its alignment with different roles.</p>
+                </div>
+                <button class="outline-button" id="analyzeAnother">↻ Analyze another</button>
+            </div>
+
+            <div class="summary-grid">
+                <article class="result-card candidate-card">
+                    <div class="card-topline">
+                        <span class="card-label">CANDIDATE PROFILE</span>
+                        <span class="small-icon">✦</span>
+                    </div>
+                    <h3 id="candidateName">Resume analysis</h3>
+                    <p id="candidateSummary" class="muted">Your extracted resume information will appear here.</p>
+                    <div class="profile-divider"></div>
+                    <div class="profile-stat">
+                        <span>Skills identified</span>
+                        <strong id="skillCount">—</strong>
+                    </div>
+                </article>
+
+                <article class="result-card best-card">
+                    <div class="card-topline">
+                        <span class="card-label">TOP CAREER MATCH</span>
+                        <span class="match-star">✦</span>
+                    </div>
+                    <p class="best-caption">Your strongest alignment</p>
+                    <h3 id="bestRole">—</h3>
+                    <div class="best-score-row">
+                        <strong id="bestScore">—</strong>
+                        <span>match score</span>
+                    </div>
+                    <div class="best-progress"><span id="bestProgress"></span></div>
+                </article>
+            </div>
+
+            <div class="result-card match-card">
+                <div class="card-heading">
+                    <div>
+                        <span class="card-label">CAREER OPPORTUNITIES</span>
+                        <h3>Explore your job matches</h3>
+                        <p class="muted">Compare how your resume aligns with each role.</p>
+                    </div>
+                    <span class="role-count">05 ROLES</span>
+                </div>
+                <div id="matchList" class="match-list"></div>
+            </div>
+
+            <div class="details-grid">
+                <article class="result-card">
+                    <span class="card-label">YOUR STRENGTHS</span>
+                    <h3>Skills identified</h3>
+                    <p class="muted">Skills extracted from your resume.</p>
+                    <div class="skill-list" id="skillsList"></div>
+                </article>
+
+                <article class="result-card">
+                    <span class="card-label">GROWTH AREAS</span>
+                    <h3>Skills to develop</h3>
+                    <p class="muted">Skills that may improve your role alignment.</p>
+                    <div class="skill-list missing-list" id="missingSkillsList"></div>
+                </article>
+            </div>
+
+            <article class="result-card suggestions-card">
+                <span class="card-label">NEXT STEPS</span>
+                <h3>Suggestions for improvement</h3>
+                <p class="muted">Ideas to strengthen your resume and career readiness.</p>
+                <ul id="suggestionsList" class="suggestions-list"></ul>
+            </article>
+
+            <p class="disclaimer">
+                Match scores represent resume-to-job alignment based on the system's
+                analysis. They are not probabilities of getting hired.
+            </p>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+            <p class="section-kicker">SIMPLE. SMART. USEFUL.</p>
+            <h2>Your next step starts here.</h2>
+            <div class="how-grid">
+                <div class="how-item"><span>01</span><h3>Upload</h3><p>Share your PDF resume securely for analysis.</p></div>
+                <div class="how-item"><span>02</span><h3>Discover</h3><p>Explore extracted skills and career alignment.</p></div>
+                <div class="how-item"><span>03</span><h3>Improve</h3><p>Use insights to identify your next growth areas.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="#"><span class="brand-icon">T</span><span>Tal<span class="brand-accent">Next</span></span></a>
+        <p>Discover your next career move.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+Job Title: Full Stack Developer
+
+Job Description:
+- Develop both frontend and backend components of web applications.
+- Design interactive, intuitive, and responsive user interfaces.
+- Build and maintain scalable server-side applications.
+- Integrate APIs, web services, and database storage solutions.
+- Test, debug, and optimize application performance.
+
+Required Technical Skills:
+- HTML, CSS, and JavaScript
+- React.js or Next.js
+- Node.js and Express.js
+- Python or Java
+- SQL or MongoDB
+- REST APIs
+- Git and GitHub
+- Basic deployment and hosting concepts
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, IT, or a related discipline.
+- Solid foundation in frontend and backend web development.
+- Clear understanding of core web technologies and database design.
+
+Required Experience:
+- 0–2 years of experience in web development.
+- Demonstrated projects building responsive websites or applications.
+- Academic coursework, personal projects, or internship exposure.
+- Basic experience deploying live web applications.
+
+Preferred Skills:
+- UI/UX design fundamentals.
+- Analytical problem-solving and debugging capabilities.
+- Basic cloud deployment knowledge.
+- Teamwork and effective communication.
+- Knowledge of application security best practices.

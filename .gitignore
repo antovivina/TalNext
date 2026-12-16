@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets / editor / OS files
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Personal resumes - keep private (the 12 sample resumes ship in the ZIP, but are not committed to Git)
+dataset/resumes/*.pdf
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+.DS_Store
+dataset/resumes/

@@ -1,0 +1,37 @@
+Job Title: Cybersecurity Engineer
+
+Job Description:
+- Safeguard computer systems, networks, and data from cyber threats.
+- Identify security vulnerabilities, risks, and exposure vectors.
+- Monitor enterprise networks for suspicious activity and anomalies.
+- Implement security policies, firewalls, and protective measures.
+- Conduct security assessments and support security incident response.
+
+Required Technical Skills:
+- Computer Networks and Protocols
+- Operating Systems (Linux and Windows)
+- Network Security Principles
+- Cryptography Fundamentals
+- Python, C, or C++
+- Firewalls and VPNs
+- Vulnerability Assessment Methods
+- Security Monitoring Tools
+- Basic Ethical Hacking Concepts
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, Cybersecurity, or Information Technology.
+- Strong background in networking architecture and operating systems.
+- Fundamental understanding of information security frameworks.
+
+Required Experience:
+- 0–2 years of experience in security roles.
+- Hands-on experience using virtual cybersecurity labs or range environments.
+- Academic projects centered on network or application security.
+- Prior internship experience in information security is beneficial.
+
+Preferred Skills:
+- Strong critical and analytical thinking.
+- High attention to detail.
+- Risk assessment and problem-solving skills.
+- Progress toward certifications (e.g., CompTIA Security+, CEH).
+- Strong incident response and clear technical communication.

@@ -1,0 +1,39 @@
+Job Title: AI/ML Engineer
+
+Job Description:
+- Build, evaluate, and deploy artificial intelligence and machine learning models.
+- Collect, clean, preprocess, and analyze diverse datasets.
+- Train, test, and tune machine learning algorithms for optimal performance.
+- Build intelligent software capabilities using modern AI techniques.
+- Integrate machine learning models into production software products.
+
+Required Technical Skills:
+- Python
+- Machine Learning Algorithms
+- Deep Learning Fundamentals
+- Applied Statistics and Probability
+- Linear Algebra
+- NumPy and Pandas
+- Scikit-learn
+- TensorFlow or PyTorch
+- Data Preprocessing and Visualization
+- Generative AI and LLM Fundamentals
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, AI/ML, Data Science, or related field.
+- Strong mathematical and computational fundamentals.
+- Practical understanding of machine learning models and methodologies.
+
+Required Experience:
+- 0–2 years of relevant experience.
+- Practical background developing ML models through coursework or projects.
+- Direct hands-on experience handling datasets and model training.
+- Hackathons, research contributions, or internships are advantageous.
+
+Preferred Skills:
+- Advanced problem-solving and structured thinking.
+- Familiarity with NLP (Natural Language Processing) and Computer Vision.
+- Prompt Engineering techniques.
+- Model deployment basics and MLOps fundamentals.
+- Passion for research, continuous learning, and experimentation.
+- Teamwork and collaborative mindset.

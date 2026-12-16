@@ -1,0 +1,39 @@
+Job Title: Cloud Engineer
+
+Job Description:
+- Assist in designing, deploying, and maintaining cloud infrastructure solutions.
+- Provision, manage, and monitor application workloads across cloud platforms.
+- Track cloud system availability, performance metrics, and uptime.
+- Support cloud security measures, identity access, and backup procedures.
+- Help optimize cloud resource usage, efficiency, and cost structures.
+
+Required Technical Skills:
+- Cloud Computing Fundamentals
+- AWS, Microsoft Azure, or Google Cloud Platform (GCP)
+- Linux and Windows System Administration
+- Networking Fundamentals (VPCs, Subnets, DNS)
+- Python or Bash Scripting
+- Virtualization Concepts
+- Docker Fundamentals
+- Database Management Basics
+- CI/CD Pipeline Fundamentals
+- Infrastructure as Code (IaC) basics (e.g., Terraform)
+
+Required Qualifications:
+- Bachelor's degree in Computer Science, IT, or equivalent.
+- Firm grasp of networking, system administration, and distributed systems.
+- Fundamental knowledge of cloud service models (IaaS, PaaS, SaaS).
+
+Required Experience:
+- 0–2 years of cloud or infrastructure experience.
+- Practical experience hosting or deploying web services on public clouds.
+- Personal or academic projects demonstrating cloud integration.
+- Internship background in cloud administration or DevOps is preferred.
+
+Preferred Skills:
+- Basic Kubernetes container orchestration experience.
+- Understanding of core DevOps practices.
+- Cloud security best practices.
+- Automation, scripting, and shell tools.
+- Monitoring, logging, and troubleshooting skills.
+- Industry certifications (e.g., AWS Cloud Practitioner, Azure Fundamentals).
